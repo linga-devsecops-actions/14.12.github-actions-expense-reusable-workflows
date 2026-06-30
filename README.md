@@ -1,2 +1,3 @@
-# Creating workflow for both nodejs application.
+# In github actions reusable workflow act as jenkins's shared library.
+
 
